@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="2000" height="2400" viewBox="0 0 2000 2400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bodyShade" x1="1000" y1="300" x2="1000" y2="2100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F5F8"/>
+      <stop offset="0.45" stop-color="#E4E6EB"/>
+      <stop offset="1" stop-color="#C7CAD3"/>
+    </linearGradient>
+    <linearGradient id="shadow" x1="1000" y1="1800" x2="1000" y2="2250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C2433" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#1C2433" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="highlight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 520) rotate(90) scale(210 450)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="collarShade" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1000 470) rotate(90) scale(120 420)">
+      <stop stop-color="#ADB3C0"/>
+      <stop offset="1" stop-color="#6D7383"/>
+    </radialGradient>
+    <linearGradient id="sleeveShade" x1="420" y1="720" x2="780" y2="1160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E4E7EE"/>
+      <stop offset="1" stop-color="#C7CBD5"/>
+    </linearGradient>
+    <linearGradient id="sleeveShadeRight" x1="1220" y1="720" x2="1580" y2="1160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E4E7EE"/>
+      <stop offset="1" stop-color="#C7CBD5"/>
+    </linearGradient>
+    <filter id="dropShadow" x="200" y="180" width="1600" height="2130" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="60" stdDeviation="90" flood-color="#121317" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="2000" height="2400" fill="transparent"/>
+  <ellipse cx="1000" cy="2050" rx="570" ry="150" fill="url(#shadow)"/>
+  <g filter="url(#dropShadow)">
+    <path d="M607 392C688 320 828 276 1000 276C1172 276 1313 320 1393 392C1440 435 1525 571 1552 630C1610 757 1632 922 1632 1128C1632 1516 1393 1852 1000 1852C607 1852 368 1516 368 1128C368 922 390 757 448 630C475 571 560 435 607 392Z" fill="url(#bodyShade)"/>
+    <path d="M803 374C873 346 937 334 1000 334C1063 334 1127 346 1197 374C1222 384 1282 430 1294 462C1298 472 1302 488 1294 498C1253 550 1152 584 1000 584C848 584 747 550 706 498C698 488 702 472 706 462C718 430 778 384 803 374Z" fill="#FBFCFE"/>
+    <path d="M813 402C879 378 938 366 1000 366C1062 366 1121 378 1187 402C1213 411 1262 454 1245 502C1216 586 1116 636 1000 636C884 636 784 586 755 502C738 454 787 411 813 402Z" fill="url(#collarShade)"/>
+    <path d="M624 400C512 412 432 520 408 620C382 727 440 908 502 1006C558 1094 655 1150 773 1170C785 1172 797 1173 809 1173C915 1173 983 1110 1015 1028C1047 1110 1115 1173 1221 1173C1233 1173 1245 1172 1257 1170C1375 1150 1472 1094 1528 1006C1590 908 1648 727 1622 620C1600 520 1516 412 1404 400" stroke="#D1D4DD" stroke-width="44" stroke-linecap="round"/>
+    <path d="M455 640C476 552 540 470 611 430C682 390 892 420 992 476C1100 412 1318 386 1389 430C1460 470 1524 552 1545 640C1564 718 1526 896 1469 1004C1406 1124 1259 1220 1105 1218C1025 1218 1000 1162 1000 1104C1000 1162 975 1218 895 1218C741 1220 594 1124 531 1004C474 896 436 718 455 640Z" fill="url(#bodyShade)"/>
+    <path d="M456 624C444 690 468 882 530 992C592 1102 734 1198 896 1200C968 1200 1002 1152 1002 1094V788C1002 742 964 708 918 706C770 700 516 500 456 624Z" fill="url(#sleeveShade)"/>
+    <path d="M1544 624C1556 690 1532 882 1470 992C1408 1102 1266 1198 1104 1200C1032 1200 998 1152 998 1094V788C998 742 1036 708 1082 706C1230 700 1484 500 1544 624Z" fill="url(#sleeveShadeRight)"/>
+    <path d="M620 430C610 454 622 556 700 628C784 706 905 750 1000 750C1095 750 1216 706 1300 628C1378 556 1390 454 1380 430" stroke="url(#highlight)" stroke-width="48" stroke-linecap="round"/>
+  </g>
+</svg>
